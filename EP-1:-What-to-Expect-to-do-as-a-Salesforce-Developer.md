@@ -1,4 +1,4 @@
-# <div align="center"> Ep. 1 - What to Expect to do as a Salesforce Developer </div> 
+# <div align="center"> What to Expect to do as a Salesforce Developer </div> 
 
 # <div align="center" > [![Salesforce Apex Master Class (Ep. 1) - What to expect to do as a Salesforce Developer](https://yt-embed.herokuapp.com/embed?v=zKidSyBn-3Q)](https://youtu.be/zKidSyBn-3Q "Salesforce Apex Master Class (Ep. 1) - What to expect to do as a Salesforce Developer")  </div>
 
@@ -54,3 +54,21 @@ One other thing you should expect people to expect out of you is to be able to d
 2) The admin tools they make available really do cut out thousands of hours of garbage you would have to otherwise deal with, so it's legitimate for businesses to expect you to build faster than on other stacks.
 
 ***   
+
+### What You Will Likely Build As A Salesforce Dev  
+
+**Sales, Service and Commerce** 
+ 
+While there are thousands of unique use cases Salesforce customers have cooked up in their orgs, in all likelihood you will be building systems that are in one of the following three areas:  
+1) Enabling Sales teams to be more effective with their jobs using Sales Cloud and/or Experience Cloud.  
+2) Enabling a service desk team to be more productive by leverage Service Cloud and/or Experience Cloud.  
+3) Enabling a business to sell their products more effectively online using Commerce Cloud and/or Experience Cloud.  
+
+I would wager to say 90%+ of most developers work is in one or more of the three areas above. If you have no interest in building tools for Sales teams, Service desks or Commerce platforms, you should probably bounce right on out of here, because that is Salesforce's bread and butter and it's what you will be building more often that not. That said, this is the majority of work on pretty much every tech stack so don't think you'll get out of this realm of work too easy anywhere else either.   
+
+***
+
+### De-mystifying The Salesforce Platform  
+
+**The Tools of the Trade**
+

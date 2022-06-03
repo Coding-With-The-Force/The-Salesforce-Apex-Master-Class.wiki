@@ -7,7 +7,7 @@ This wiki hopes to simplify and create a free path to learning all there is to k
 ### Table of Contents:
 
 **Beginner Apex Classes**  
-1. [What to Expect to do as a Salesforce Developer](https://github.com/Coding-With-The-Force/The-Salesforce-Apex-Master-Class/wiki/Ep.-1---What-to-Expect-to-do-as-a-Salesforce-Developer)
+1. [What to Expect to do as a Salesforce Developer](https://github.com/Coding-With-The-Force/The-Salesforce-Apex-Master-Class/wiki/EP-1:-What-to-Expect-to-do-as-a-Salesforce-Developer)
 2. How to Setup a Free Salesforce Developer Org  
 3. What is the Apex Programming Language?  
 4. What is an IDE?  
